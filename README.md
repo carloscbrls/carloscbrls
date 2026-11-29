@@ -12,6 +12,7 @@ This GitHub account is the workshop behind two companies:
 - **AI agents and automation for small business and nonprofits** — working systems, set up and documented so a small team can actually use them.
 - **The Applied AI & Automation Lab** — a hands-on training program launching January 2027 in the Central Valley. Participants learn by building; every session ends with something that runs. Apply at [academy.cc3po.com](https://academy.cc3po.com).
 - **Websites** — fast, static sites for our own properties and for clients, mostly built with Astro and published through Netlify.
+- **Portfolio examples** — nine example websites for nine local-business markets, browsable as a catalog in [portfolio-examples](https://github.com/carloscbrls/portfolio-examples); the canonical hub is [ccfamily.com/examples](https://ccfamily.com/examples).
 - **CC3PO music** — original albums and singles written and produced in the Central Valley, at [music.cc3po.com](https://music.cc3po.com).
 
 ## How these repositories are organized
