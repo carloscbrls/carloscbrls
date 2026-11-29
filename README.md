@@ -23,6 +23,18 @@ This GitHub account is the workshop behind two companies:
 
 Client websites also live in this account. They are listed for clarity only and are not open projects.
 
+## Local AI, in the open
+
+[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Sizing%20Lab%20Space-ffc107)](https://huggingface.co/spaces/carloscbrls/local-ai-sizing-lab)
+
+We size local AI deployments on paper before installing anything: weights at the chosen quant, plus the KV cache at the job's context, summed against the machine's fast memory. Capacity decides what fits; memory bandwidth decides how fast it writes. The method, its tables, and its measured anchors are published, not kept in a drawer:
+
+- [Local AI Sizing Lab](https://github.com/carloscbrls/local-ai-sizing-lab) — the sizing method, tables, worked examples, and calculator source, here on GitHub.
+- [Sizing Lab Space](https://huggingface.co/spaces/carloscbrls/local-ai-sizing-lab) — the interactive calculator on Hugging Face.
+- [local-ai-deployment-profiles](https://huggingface.co/carloscbrls/local-ai-deployment-profiles) — the method as a Hugging Face artifact, alongside the golden-set datasets in the [CC3PO collection](https://huggingface.co/collections/carloscbrls/cc3po-local-ai-for-small-business).
+
+Also on Bluesky: [@cc3po.com](https://bsky.app/profile/cc3po.com).
+
 ## Links
 
 - [cc3po.com](https://cc3po.com) — main site
